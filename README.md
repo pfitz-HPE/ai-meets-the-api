@@ -34,6 +34,7 @@ The AI walks you through setup, one step at a time: your machine, GitHub, API ac
 | ClearPass | `platforms/clearpass.md` |
 | Apstra | `platforms/apstra.md` |
 | Junos devices (EX, SRX, MX) | `platforms/junos.md` |
+| AOS 10 (APs and gateways, through Central) | `platforms/aos10.md` |
 | AOS 8 (Mobility Conductor, controllers) | `platforms/aos8.md` |
 | Fabric Composer | `platforms/fabric-composer.md` |
 | User Experience Insight (UXI) | `platforms/uxi.md` |
