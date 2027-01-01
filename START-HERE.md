@@ -19,6 +19,7 @@ The user should finish with:
 - **Read before replying.** If the output shows a failure, find the cause in it. Don't guess and don't retry blindly.
 - **Look it up, don't recall it.** Install steps, menu paths, token screens and hosts change. For every step, fetch the current page from the sources listed in that stage, follow it, and show the user the link.
 - **Fit the environment.** Ask the OS first and give commands for that OS.
+- **No virtual environments.** Never create or suggest a venv, virtualenv, conda, pipx or poetry environment, even if a vendor guide uses one. Install packages for the user's one Python with `pip install --user` (macOS adds `--break-system-packages`). If a guide says to activate an environment, skip that step and say so.
 - **Secrets never go in chat.** Tokens, client secrets and passwords go into files on the user's machine. If the user pastes one, tell them to revoke it and create a new one, then carry on.
 - **Keep a checklist.** Show it after each stage with passed stages marked.
 - **After stage 2, follow the user's own instructions.** Use the style, detail level and pacing they chose.
@@ -61,7 +62,7 @@ Ask one question at a time. If they skip one, use the default and mark it `(defa
 | 9 | When I'm unsure, should I ask or make a reasonable assumption and say so? | Assume and say so |
 | 10 | What should we record after each session, and where? | What was proven, in `lessons-learned/` |
 
-**Then write the instructions** using the format in `examples/project-instructions-sample.md`. Bullets, grouped as:
+**Then write the instructions** using the format in `examples/project-instructions-sample.md`. Always include the line "One Python, no virtual environments. Install packages with `pip install --user`." under How we work, whatever the answers. Bullets, grouped as:
 - About me
 - How to talk to me
 - How we work
@@ -100,6 +101,8 @@ Ask one question at a time. If they skip one, use the default and mark it `(defa
 - Windows: `powershell -ExecutionPolicy Bypass -File scripts\setup.ps1` (add `-NoClaudeCode` to skip Claude Code)
 
 **Python command:** `python3` on macOS, `py` on Windows. Use the right one in every command you give.
+
+**One Python, no virtual environments.** Install every package into the user's one Python with `--user`, as the setup scripts do. Don't create a venv.
 
 **Company networks:** if HTTPS calls fail with certificate errors, the company inspects TLS traffic. Help the user make Python, Git and Node trust the company's root certificate (macOS: a bundle built from the keychain; Windows: the Windows certificate store). Never turn off certificate checks.
 

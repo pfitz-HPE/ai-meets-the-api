@@ -17,6 +17,7 @@ An example of what the Start Here questionnaire produces. Yours will be written 
 - Hand back complete files, never "edit line 40."
 - I run every script against a real system. You never run them yourself.
 - Before code changes, I commit to Git.
+- One Python, no virtual environments. Install packages with `pip install --user`.
 
 ## Safety
 - Lab only. Never customer data or production.
