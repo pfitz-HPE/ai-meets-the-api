@@ -30,7 +30,7 @@ Look up each step in the Tokens guide; screens change.
 
 ## Grounding
 
-- **New or Classic?** Training data mixes Classic Central and new Central. They use different hosts, credentials and endpoints. Confirm which one every example targets.
+- **New or Classic?** Training data mixes Classic Central and new Central. They use different hosts, credentials and endpoints. Confirm which one every example targets. If the account is on Classic Central, switch to `aruba-central-classic.md`.
 - Before writing code, find each endpoint in the current reference and cite it.
 - Check each endpoint's version label; some are still alpha.
 - List what the sources don't answer. Don't fill gaps with guesses.
