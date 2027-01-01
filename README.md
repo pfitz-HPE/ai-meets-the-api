@@ -1,0 +1,31 @@
+# AI Meets the API
+
+LLM-guided jump starts for building with HPE Networking APIs. You describe the system; the AI helps you build it.
+
+> Work in progress. Public information only: this repo points to vendor documentation instead of copying it, because APIs change.
+
+## Start
+
+1. Add the files in this repo to your AI project's knowledge.
+2. Tell the AI: **run Start Here**.
+
+The AI walks you through setup, one step at a time: your machine, GitHub, API access, and your project instructions. It finishes with a check that prints your org name.
+
+## What's here
+
+| Path | What it is |
+|---|---|
+| `START-HERE.md` | Setup, guided by the AI. Includes the questionnaire that writes your project instructions |
+| `platforms/` | One jump start per platform: where the docs live, how to ground the AI, and what to prove in a lab |
+| `lessons-learned/` | What people learned the hard way. Living, dated, open to contributions |
+| `examples/` | Sample output, such as a finished set of project instructions |
+| `scripts/` | Small helpers: machine setup and hello-API checks |
+| `templates/` | Credential file templates. Your filled-in copies never get committed |
+
+## Platforms
+
+- Mist
+- Aruba Central (new Central)
+- HPE GreenLake platform
+
+To add one, copy `platforms/_template.md`. See `CONTRIBUTING.md`.
