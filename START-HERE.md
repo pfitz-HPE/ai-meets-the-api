@@ -90,7 +90,7 @@ Ask one question at a time. If they skip one, use the default and mark it `(defa
 | Homebrew (macOS) | https://brew.sh |
 | winget (Windows) | https://learn.microsoft.com/windows/package-manager/winget/ |
 | Python | https://www.python.org/downloads |
-| Git | https://git-scm.com/downloads |
+| Git | https://git-scm.com/install/ |
 | GitHub CLI | https://cli.github.com |
 | Claude Code | https://code.claude.com/docs/en/setup |
 | Platform SDKs | The Sources table in each `platforms/<platform>.md` |
