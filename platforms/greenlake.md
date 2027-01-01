@@ -12,7 +12,7 @@ The platform under Aruba Central: workspaces, users, devices, subscriptions and 
 
 If sources disagree, the reference and a lab test win.
 
-## Access (used by Start Here, stage 5)
+## Access (used by Start Here, stage 4)
 
 Look up each step on the developer portal; screens change.
 1. **Workspace:** confirm the user has a GreenLake workspace for lab use.

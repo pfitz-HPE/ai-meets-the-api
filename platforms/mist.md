@@ -16,7 +16,7 @@ Instructions for the AI. Pointers, not copies: read the sources fresh each sessi
 
 If sources disagree, the OpenAPI definition and a lab test win.
 
-## Access (used by Start Here, stage 5)
+## Access (used by Start Here, stage 4)
 
 Look up each step in the automation guide; menu paths change.
 1. **Lab org:** confirm the user has one. Never a customer's org.

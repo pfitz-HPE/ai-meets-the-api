@@ -14,7 +14,7 @@ HPE Aruba Networking User Experience Insight: sensors, agents, groups and tests.
 
 If sources disagree, the OpenAPI file linked from the onboarding overview wins.
 
-## Access (used by Start Here, stage 5)
+## Access (used by Start Here, stage 4)
 
 1. **Lab dashboard:** confirm one the user may change. Never a customer's.
 2. **Prerequisites:** check the onboarding overview's list; the dashboard may need preparing first.

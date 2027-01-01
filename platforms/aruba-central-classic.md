@@ -18,7 +18,7 @@ Ask the user how they sign in and what the UI looks like, then confirm with the 
 
 If sources disagree, the Swagger in the user's Central UI wins.
 
-## Access (used by Start Here, stage 5)
+## Access (used by Start Here, stage 4)
 
 1. **Lab account:** confirm one the user may change. Never a customer's.
 2. **API Gateway:** find the account's base URL (it depends on the cluster), then create an application and token as the current guide describes.

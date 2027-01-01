@@ -19,7 +19,7 @@ Tip: add `.md` to a developer hub guide URL for a clean Markdown version.
 
 If sources disagree, the reference and a lab test win.
 
-## Access (used by Start Here, stage 5)
+## Access (used by Start Here, stage 4)
 
 Look up each step in the Tokens guide; screens change.
 1. **Lab workspace:** confirm the user has a GreenLake workspace with new Central. Never a customer's.

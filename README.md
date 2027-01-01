@@ -17,7 +17,7 @@ The AI walks you through setup, one step at a time: your machine, GitHub, API ac
 
 | Path | What it is |
 |---|---|
-| `START-HERE.md` | Setup, guided by the AI. Includes the questionnaire that writes your project instructions |
+| `START-HERE.md` | Setup, guided by the AI. Ends with starter project instructions you can edit |
 | `platforms/` | One jump start per platform: where the docs live, how to ground the AI, and what to prove in a lab |
 | `lessons-learned/` | What people learned the hard way. Living, dated, open to contributions |
 | `examples/` | Sample output, such as a finished set of project instructions |

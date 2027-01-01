@@ -8,7 +8,7 @@ The user should finish with:
 - a working machine,
 - a GitHub repo,
 - API access to their platforms,
-- project instructions written from their own answers,
+- starter project instructions, saved where their AI will use them,
 - and a hello-API check that prints their org.
 
 ---
@@ -22,7 +22,6 @@ The user should finish with:
 - **No virtual environments.** Never create or suggest a venv, virtualenv, conda, pipx or poetry environment, even if a vendor guide uses one. Install packages for the user's one Python with `pip install --user` (macOS adds `--break-system-packages`). If a guide says to activate an environment, skip that step and say so.
 - **Secrets never go in chat.** Tokens, client secrets and passwords go into files on the user's machine. If the user pastes one, tell them to revoke it and create a new one, then carry on.
 - **Keep a checklist.** Show it after each stage with passed stages marked.
-- **After stage 2, follow the user's own instructions.** Use the style, detail level and pacing they chose.
 
 Open with:
 > "Welcome. This takes 20 to 40 minutes. First: which OS are you on, and which platforms will you work with?"
@@ -43,37 +42,7 @@ Open with:
 
 ---
 
-## Stage 2: Questionnaire, for their project instructions
-
-**Goal:** a set of project instructions written from the user's answers, used for the rest of setup and saved in stage 6.
-
-Ask one question at a time. If they skip one, use the default and mark it `(default)` so it's easy to change later.
-
-| # | Ask | Default |
-|---|---|---|
-| 1 | Your role, and experience with Python, APIs and Git? | Network engineer, new to Python |
-| 2 | Which platforms, and read-only or write access? | Read-only to start |
-| 3 | How should I talk to you: bullets or prose? How much detail? | Short bullets |
-| 4 | How should I give you commands: one block at a time, or all at once? | One block at a time, combined where safe |
-| 5 | When code changes, do you want complete files or just the changes? | Complete files |
-| 6 | Who runs scripts against real systems: you or the AI? | You |
-| 7 | Before anything changes a system, what do you want to see first? | The planned change, then your OK |
-| 8 | What's off limits? (Customer data, production, certain sites) | Customer data and production |
-| 9 | When I'm unsure, should I ask or make a reasonable assumption and say so? | Assume and say so |
-| 10 | What should we record after each session, and where? | What was proven, in `lessons-learned/` |
-
-**Then write the instructions** using the format in `examples/project-instructions-sample.md`. Always include the line "One Python, no virtual environments. Install packages with `pip install --user`." under How we work, whatever the answers. Bullets, grouped as:
-- About me
-- How to talk to me
-- How we work
-- Safety
-- Memory
-
-**Check:** show the draft and ask "Anything to change?" Apply the changes before moving on.
-
----
-
-## Stage 3: Machine
+## Stage 2: Machine
 
 **Goal:** the tools installed and working.
 
@@ -110,7 +79,7 @@ Ask one question at a time. If they skip one, use the default and mark it `(defa
 
 ---
 
-## Stage 4: GitHub
+## Stage 3: GitHub
 
 **Goal:** a repo that backs up the user's work and gives the AI a history to restore from.
 
@@ -138,7 +107,7 @@ Ask one question at a time. If they skip one, use the default and mark it `(defa
 
 ---
 
-## Stage 5: API access
+## Stage 4: API access
 
 **Goal:** credentials that work, stored safely, proven by a hello-API call.
 
@@ -154,19 +123,20 @@ For each platform the user chose, open `platforms/<platform>.md` and follow its 
 
 ---
 
-## Stage 6: Save the project instructions
+## Stage 5: Save the project instructions
 
-**Goal:** the stage-2 instructions saved where they'll be used.
+**Goal:** starter project instructions, saved where they'll be used.
 
-1. **In the repo:** save them as `PROJECT-INSTRUCTIONS.md`. If the user has an AI coding tool that reads its own file, save a copy under that name too (for example `CLAUDE.md` for Claude Code, `AGENTS.md` for tools that read it). Commit them.
-2. **In the AI project:** if you can write to the project's instructions, do it. If not, show the final text in one block and tell the user where to paste it: the instructions setting of their AI project (Claude Projects, ChatGPT Projects, or their tool's equivalent). Look up the current location in that tool's docs if unsure.
-3. Tell the user: these are theirs. Update them whenever something about how they work changes.
+1. **Draft:** start from `examples/project-instructions-sample.md`. Fill in the OS, platforms and lab from stage 1, keep the line "One Python, no virtual environments. Install packages with `pip install --user`.", show the draft, and apply any changes the user asks for.
+2. **In the repo:** save them as `PROJECT-INSTRUCTIONS.md`. If the user has an AI coding tool that reads its own file, save a copy under that name too (for example `CLAUDE.md` for Claude Code, `AGENTS.md` for tools that read it). Commit them.
+3. **In the AI project:** if you can write to the project's instructions, do it. If not, show the final text in one block and tell the user where to paste it: the instructions setting of their AI project (Claude Projects, ChatGPT Projects, or their tool's equivalent). Look up the current location in that tool's docs if unsure.
+4. Tell the user: these are theirs. Update them whenever something about how they work changes.
 
 **Check:** the files are committed, and the user confirms the project instructions are saved.
 
 ---
 
-## Stage 7: Lessons learned
+## Stage 6: Lessons learned
 
 **Goal:** a place to record what gets proven.
 
@@ -178,7 +148,7 @@ For each platform the user chose, open `platforms/<platform>.md` and follow its 
 
 ---
 
-## Stage 8: Hand-off
+## Stage 7: Hand-off
 
 Show the finished checklist, then say:
 

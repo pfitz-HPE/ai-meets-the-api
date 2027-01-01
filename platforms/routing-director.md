@@ -11,7 +11,7 @@ Juniper Routing Director (formerly Paragon Automation): transport network automa
 
 Pick the release that matches the server before reading anything. If sources disagree, the API Reference for that release wins.
 
-## Access (used by Start Here, stage 5)
+## Access (used by Start Here, stage 4)
 
 1. **Lab instance:** confirm one the user may change. Never production.
 2. **Account:** a user or API credential with the least privilege that works, following the API Reference. Store it in a file ignored by Git.

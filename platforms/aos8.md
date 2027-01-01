@@ -14,7 +14,7 @@ Mobility Conductor, managed controllers and standalone controllers. Instructions
 
 Instant APs (no controller) have their own REST API guide per release: look it up for the user's version. If sources disagree, the Conductor's own API docs win.
 
-## Access (used by Start Here, stage 5)
+## Access (used by Start Here, stage 4)
 
 1. **Lab Conductor or controller:** confirm one the user may change. Never production.
 2. **Account:** a management user with the least privilege that works, stored in a file ignored by Git.

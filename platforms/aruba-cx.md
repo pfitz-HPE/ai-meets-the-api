@@ -15,7 +15,7 @@ The REST API on AOS-CX switches themselves. Instructions for the AI. Pointers, n
 
 The developer hub has a version picker: pick the one matching the switch's firmware. If sources disagree, the switch's own Swagger UI wins.
 
-## Access (used by Start Here, stage 5)
+## Access (used by Start Here, stage 4)
 
 1. **Lab switch:** confirm one the user may change. Never a production switch.
 2. **Enable the API:** follow the current guide for the switch's firmware.

@@ -14,7 +14,7 @@ ClearPass Policy Manager REST API. Instructions for the AI. Pointers, not copies
 
 If sources disagree, the server's own API explorer wins.
 
-## Access (used by Start Here, stage 5)
+## Access (used by Start Here, stage 4)
 
 1. **Lab server:** confirm one the user may use. Never production.
 2. **API client:** create one with an operator profile limited to what's needed, following the current guide. Store the client ID and secret in a file ignored by Git.

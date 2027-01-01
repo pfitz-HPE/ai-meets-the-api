@@ -13,7 +13,7 @@ Data center fabric automation. Instructions for the AI. Pointers, not copies: re
 
 The API and SDK track the Apstra release. If sources disagree, the server's own API explorer wins.
 
-## Access (used by Start Here, stage 5)
+## Access (used by Start Here, stage 4)
 
 1. **Lab server:** confirm one the user may change, such as a lab or sandbox. Never production.
 2. **Account:** a user with the least privilege that works, stored in a file ignored by Git.

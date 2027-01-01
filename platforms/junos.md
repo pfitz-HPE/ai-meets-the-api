@@ -13,7 +13,7 @@ EX, SRX and MX devices managed directly, not through Mist. Instructions for the 
 
 If sources disagree, the device's own behavior in a lab wins.
 
-## Access (used by Start Here, stage 5)
+## Access (used by Start Here, stage 4)
 
 1. **Lab device:** confirm one the user may change. Never production.
 2. **Is it Mist-managed?** Then use the Mist jump start instead; local changes would be overwritten.

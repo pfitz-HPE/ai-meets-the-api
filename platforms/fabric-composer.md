@@ -13,7 +13,7 @@ HPE Aruba Networking Fabric Composer (AFC): data center fabric orchestration for
 
 If sources disagree, the instance's own API Explorer wins.
 
-## Access (used by Start Here, stage 5)
+## Access (used by Start Here, stage 4)
 
 1. **Lab instance:** confirm one the user may change. Never production.
 2. **Account:** a user with the least privilege that works, stored in a file ignored by Git.

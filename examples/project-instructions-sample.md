@@ -1,6 +1,6 @@
 # Sample project instructions
 
-An example of what the Start Here questionnaire produces. Yours will be written from your own answers.
+The starting point Start Here uses for your project instructions. Edit it to fit how you work.
 
 ## About me
 - Network engineer. Comfortable with networking, new to Python.

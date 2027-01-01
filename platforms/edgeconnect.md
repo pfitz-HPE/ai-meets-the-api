@@ -15,7 +15,7 @@ Orchestrator and appliance APIs. Instructions for the AI. Pointers, not copies: 
 
 If sources disagree, the Orchestrator's own Swagger wins.
 
-## Access (used by Start Here, stage 5)
+## Access (used by Start Here, stage 4)
 
 1. **Lab Orchestrator:** confirm one the user may use. Never production.
 2. **API key:** create one in Orchestrator with the least privilege that works, following the current guide. Store it in a file ignored by Git.
