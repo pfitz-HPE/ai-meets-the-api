@@ -32,7 +32,7 @@ Open with:
 
 **Ask**
 - OS: macOS, Windows or Linux.
-- Platforms: Mist, Aruba Central, HPE GreenLake, or others in `platforms/`.
+- Platforms: any in `platforms/` (Mist, Aruba Central, GreenLake, Aruba CX, EdgeConnect, ClearPass, Apstra, Junos).
 - Access: do they have a lab org or workspace? (Never a customer's.)
 - Which AI tools their company has approved, and whether they use an AI project (shared knowledge across chats).
 

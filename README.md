@@ -24,8 +24,15 @@ The AI walks you through setup, one step at a time: your machine, GitHub, API ac
 
 ## Platforms
 
-- Mist
-- Aruba Central (new Central)
-- HPE GreenLake platform
+| Platform | Jump start |
+|---|---|
+| Mist | `platforms/mist.md` |
+| Aruba Central (new Central) | `platforms/aruba-central.md` |
+| HPE GreenLake platform | `platforms/greenlake.md` |
+| Aruba CX switches | `platforms/aruba-cx.md` |
+| Aruba EdgeConnect SD-WAN | `platforms/edgeconnect.md` |
+| ClearPass | `platforms/clearpass.md` |
+| Apstra | `platforms/apstra.md` |
+| Junos devices (EX, SRX, MX) | `platforms/junos.md` |
 
 To add one, copy `platforms/_template.md`. See `CONTRIBUTING.md`.
