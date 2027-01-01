@@ -44,3 +44,7 @@ The AI walks you through setup, one step at a time: your machine, GitHub, API ac
 | Classic Aruba Central | `platforms/aruba-central-classic.md` |
 
 To add one, copy `platforms/_template.md`. See `CONTRIBUTING.md`.
+
+## License
+
+MIT. See `LICENSE`. Use it, adapt it, share it; keep the notice.
