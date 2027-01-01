@@ -1,7 +1,7 @@
 """Hello Central: proves your GreenLake API client reaches new Aruba Central. Read only.
 
 Needs a central_token.yaml file in this folder (see central_token.example.yaml).
-Run:  python3.12 hello_central.py
+Run:  python3 hello_central.py        (Windows: py hello_central.py)
 """
 import os
 import sys

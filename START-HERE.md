@@ -2,6 +2,8 @@
 
 Instructions for the AI. When the user says **run Start Here**, guide them through the stages below, in order.
 
+Written for any AI assistant that can read these files (Claude, ChatGPT, Copilot and others), on macOS or Windows.
+
 The user should finish with:
 - a working machine,
 - a GitHub repo,
@@ -32,7 +34,7 @@ Open with:
 
 **Ask**
 - OS: macOS, Windows or Linux.
-- Platforms: any in `platforms/` (Mist, Aruba Central, GreenLake, Aruba CX, EdgeConnect, ClearPass, Apstra, Junos).
+- Platforms: any in `platforms/` (the README has the full list).
 - Access: do they have a lab org or workspace? (Never a customer's.)
 - Which AI tools their company has approved, and whether they use an AI project (shared knowledge across chats).
 
@@ -75,29 +77,33 @@ Ask one question at a time. If they skip one, use the default and mark it `(defa
 **Goal:** the tools installed and working.
 
 **Install or confirm**
-- A package manager (macOS: Homebrew)
+- A package manager (macOS: Homebrew; Windows: winget)
 - Python 3, current supported version
 - Git and the GitHub CLI
-- Claude Code, if approved
-- The vendor SDKs for their platforms
+- An AI coding tool, if approved (for example Claude Code)
+- The SDKs listed in each chosen platform's jump start
 
 **Look up (current steps)**
 
 | Item | Source |
 |---|---|
-| Homebrew | https://brew.sh |
+| Homebrew (macOS) | https://brew.sh |
+| winget (Windows) | https://learn.microsoft.com/windows/package-manager/winget/ |
 | Python | https://www.python.org/downloads |
 | Git | https://git-scm.com/downloads |
 | GitHub CLI | https://cli.github.com |
 | Claude Code | https://code.claude.com/docs/en/setup |
-| Mist SDK (`mistapi`) | https://github.com/tmunzer/mistapi_python (README: install) |
-| Aruba SDK (`pycentral`) | https://github.com/aruba/pycentral (README: install; check the current major version) |
+| Platform SDKs | The Sources table in each `platforms/<platform>.md` |
 
-**Shortcut on macOS:** `scripts/setup.sh` installs and checks the basics in one run. Use it if the user prefers, then read its `[FAIL]` lines together.
+**Shortcuts:** these install and check the basics in one run. Use one if the user prefers, then read its `[FAIL]` lines together.
+- macOS: `bash scripts/setup.sh` (add `--no-claude-code` to skip Claude Code)
+- Windows: `powershell -ExecutionPolicy Bypass -File scripts\setup.ps1` (add `-NoClaudeCode` to skip Claude Code)
 
-**Company networks:** if HTTPS calls fail with certificate errors, the company inspects TLS traffic. Help the user point Python, Git and Node at the company's root certificate bundle. Never turn off certificate checks.
+**Python command:** `python3` on macOS, `py` on Windows. Use the right one in every command you give.
 
-**Check:** each tool prints its version, and `python3 -c "import <sdk>"` works for each SDK.
+**Company networks:** if HTTPS calls fail with certificate errors, the company inspects TLS traffic. Help the user make Python, Git and Node trust the company's root certificate (macOS: a bundle built from the keychain; Windows: the Windows certificate store). Never turn off certificate checks.
+
+**Check:** each tool prints its version, and `python3 -c "import <sdk>"` (Windows: `py -c ...`) works for each SDK.
 
 ---
 
@@ -139,7 +145,7 @@ For each platform the user chose, open `platforms/<platform>.md` and follow its 
 1. Confirm a lab org or workspace. Never a customer's.
 2. Create the least-privilege credential the docs allow. Read-only to start.
 3. Store it in a file covered by `.gitignore`, using the matching file in `templates/`.
-4. Run the platform's hello-API check from `scripts/`.
+4. Run the platform's hello-API check from `scripts/` if there is one. If not, write a short read-only check from the jump start's Access section, show it to the user, and let them run it.
 
 **Check:** the hello-API check prints `PASS` and the user confirms it's the right org or workspace. Then `git status` shows no credential files.
 
@@ -149,8 +155,8 @@ For each platform the user chose, open `platforms/<platform>.md` and follow its 
 
 **Goal:** the stage-2 instructions saved where they'll be used.
 
-1. **In the repo:** save them as `PROJECT-INSTRUCTIONS.md`, and also as `CLAUDE.md` if the user has Claude Code. Commit both.
-2. **In the AI project:** if you can write to the project's instructions, do it. If not, show the final text in one block and tell the user where to paste it (for Claude: the project's instructions setting). Look up the current location in the AI tool's docs if unsure.
+1. **In the repo:** save them as `PROJECT-INSTRUCTIONS.md`. If the user has an AI coding tool that reads its own file, save a copy under that name too (for example `CLAUDE.md` for Claude Code, `AGENTS.md` for tools that read it). Commit them.
+2. **In the AI project:** if you can write to the project's instructions, do it. If not, show the final text in one block and tell the user where to paste it: the instructions setting of their AI project (Claude Projects, ChatGPT Projects, or their tool's equivalent). Look up the current location in that tool's docs if unsure.
 3. Tell the user: these are theirs. Update them whenever something about how they work changes.
 
 **Check:** the files are committed, and the user confirms the project instructions are saved.

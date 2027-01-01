@@ -3,7 +3,7 @@
 Needs a .env file in this folder:
     MIST_HOST=api.mist.com        (your cloud's API host)
     MIST_APITOKEN=<your token>
-Run:  python3.12 hello_mist.py
+Run:  python3 hello_mist.py        (Windows: py hello_mist.py)
 """
 import sys
 
