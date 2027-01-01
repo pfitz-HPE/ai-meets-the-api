@@ -144,7 +144,7 @@ For each platform the user chose, open `platforms/<platform>.md` and follow its 
 **For every platform**
 1. Confirm a lab org or workspace. Never a customer's.
 2. Create the least-privilege credential the docs allow. Read-only to start.
-3. Store it in a file covered by `.gitignore`, using the matching file in `templates/`.
+3. Store it in a file covered by `.gitignore`: use the matching file in `templates/` if there is one; otherwise a `.env` file, with variable names you propose and the user approves.
 4. Run the platform's hello-API check from `scripts/` if there is one. If not, write a short read-only check from the jump start's Access section, show it to the user, and let them run it.
 
 **Check:** the hello-API check prints `PASS` and the user confirms it's the right org or workspace. Then `git status` shows no credential files.

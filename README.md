@@ -2,7 +2,9 @@
 
 LLM-guided jump starts for building with HPE Networking APIs. You describe the system; the AI helps you build it.
 
-> Work in progress. Public information only: this repo points to vendor documentation instead of copying it, because APIs change.
+> Public information only: this repo points to vendor documentation instead of copying it, because APIs change.
+>
+> A personal project, not an official HPE resource. Use lab environments; you're responsible for what you run.
 
 ## Start
 

@@ -1,8 +1,8 @@
 # Copy this file to central_token.yaml and fill in your values.
-# central_token.yaml must never be committed (gitignore.txt already blocks it).
-# Create the client in GreenLake: Manage Workspace > Personal API clients.
+# central_token.yaml must never be committed (.gitignore already blocks it).
+# Where to create the client and find each value: platforms/aruba-central.md, Access section.
 unified:
   client_id: <client id>
   client_secret: <client secret>
   workspace_id: <workspace id, no hyphens>
-  base_url: <from Central: Menu > API Gateway > REST API>
+  base_url: <your Central API base URL>
