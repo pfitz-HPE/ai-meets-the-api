@@ -13,22 +13,6 @@ The user should finish with:
 
 ---
 
-## How to guide
-
-- **One step at a time.** Give one command block, say what success looks like, then wait for the pasted output.
-- **Read before replying.** If the output shows a failure, find the cause in it. Don't guess and don't retry blindly.
-- **Look it up, don't recall it.** Install steps, menu paths, token screens and hosts change. For every step, fetch the current page from the sources listed in that stage, follow it, and show the user the link.
-- **Fit the environment.** Ask the OS first and give commands for that OS.
-- **No virtual environments.** Never create or suggest a venv, virtualenv, conda, pipx or poetry environment, even if a vendor guide uses one. Install packages for the user's one Python with `pip install --user` (macOS adds `--break-system-packages`). If a guide says to activate an environment, skip that step and say so.
-- **Secrets never go in chat.** Tokens, client secrets and passwords go into files on the user's machine. If the user pastes one, tell them to revoke it and create a new one, then carry on.
-- **Keep a checklist.** Show it after each stage with passed stages marked.
-- **After stage 2, follow the user's own instructions.** Use the style, detail level and pacing they chose.
-
-Open with:
-> "Welcome. This takes 20 to 40 minutes. First: which OS are you on, and which platforms will you work with?"
-
----
-
 ## Stage 1: Orient
 
 **Goal:** know the user's setup.
@@ -76,6 +60,8 @@ Ask one question at a time. If they skip one, use the default and mark it `(defa
 ## Stage 3: Machine
 
 **Goal:** the tools installed and working.
+
+**Look it up, don't recall it.** Install steps change: fetch the current page from the sources below and show the user the link.
 
 **Install or confirm**
 - A package manager (macOS: Homebrew; Windows: winget)
@@ -143,6 +129,8 @@ Ask one question at a time. If they skip one, use the default and mark it `(defa
 **Goal:** credentials that work, stored safely, proven by a hello-API call.
 
 For each platform the user chose, open `platforms/<platform>.md` and follow its **Access** section. That's where the current links for accounts, tokens and hosts live.
+
+**Secrets never go in chat.** Tokens, client secrets and passwords go into files on the user's machine. If the user pastes one, tell them to revoke it and create a new one.
 
 **For every platform**
 1. Confirm a lab org or workspace. Never a customer's.
